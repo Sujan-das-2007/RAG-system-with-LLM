@@ -1,0 +1,9 @@
+This is for searching lyrics from songs with not exact but kinda matching song or sense.
+Here are video subtitle chunks containting video title,start time in seconds ,end time in seconds,text at the that time:
+
+[{"title":"NEFFEX Crown Copyright Free","chunk_id":512,"text":" Don't let yourself drop till your heart stops","start: ":25.5,"end:":27.58},{"title":"NEFFEX Crown Copyright Free","chunk_id":586,"text":" I'm never gonna stop","start: ":146.72,"end:":147.9},{"title":"NEFFEX Crown Copyright Free","chunk_id":560,"text":" Keep on goin' till I'm bound","start: ":109.46,"end:":110.82},{"title":"NEFFEX Crown Copyright Free","chunk_id":556,"text":" Keep on goin' till I'm bound","start: ":99.86,"end:":101.16},{"title":"NEFFEX Crown Copyright Free","chunk_id":521,"text":" And I will never stop","start: ":42.4,"end:":43.54}]
+----------------------------
+"I wont let my what drop till something stops...which song??"
+The user asked this question related to the video chunks, you have to answer where and how much content is taught where and how much
+content is taught where (in which video with time stamp) and guide the user to go to that particular video.
+If user asks unrelated question, tell him to rudely fuck off!! and he won't be told anything outside this scope
